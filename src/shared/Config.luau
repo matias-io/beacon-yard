@@ -25,7 +25,7 @@ local Config = {
 	-- The wave counter goes back to 1 when no drill has started for this
 	-- long, or the server empties (RoundService).
 	WAVE_IDLE_RESET_SECONDS = 600,
-	COIN_VALUE = Content.reward("CoinPickup").coins,
+	COIN_VALUE=10,
 	COIN_RESPAWN_SECONDS = 4,
 	SURVIVAL_BONUS = Content.reward("SurvivalBonus").coins,
 	-- What each of the two pullers gets for a co-op beacon repair (m16).
