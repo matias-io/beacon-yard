@@ -26,7 +26,7 @@ local Config = {
 	-- long, or the server empties (RoundService).
 	WAVE_IDLE_RESET_SECONDS = 600,
 	COIN_VALUE = Content.reward("CoinPickup").coins,
-	COIN_RESPAWN_SECONDS = 4,
+	COIN_RESPAWN_SECONDS = 3,
 	SURVIVAL_BONUS = Content.reward("SurvivalBonus").coins,
 	-- What each of the two pullers gets for a co-op beacon repair (m16).
 	CREW_BONUS = Content.reward("BeaconRepair").coins,
