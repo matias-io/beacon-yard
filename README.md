@@ -2,6 +2,18 @@
 
 Beacon Yard is the game you build in the Beacon Yard Roblox course. It is a walled yard at dusk. You touch pads to collect coins, start a drill at the beacon, fight a drone with a wrench, and spend coins at the quartermaster. The code is Luau, kept in plain files and synced into Roblox Studio with Rojo.
 
+[![ci](https://github.com/matias-io/beacon-yard/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/matias-io/beacon-yard/actions/workflows/ci.yml)
+
+## Engineering case studies
+
+This fork is the worked example from the course's portfolio lesson. Each row links to the code and the test that back the number.
+
+| Case study | Play it | Measured result | Key source files and tests |
+|---|---|---|---|
+| Network rescue | [m15-scale](https://github.com/ReimagineMedias/beacon-yard/tree/m15-scale) | 40 drones: 36 KB/s per player down to about 2.5 KB/s, a 253-byte packet at 10 Hz | [`DronePacket.luau`](src/shared/DronePacket.luau), [`DronePacket.spec.luau`](unit/specs/DronePacket.spec.luau) |
+| Live-ops multiplier clamp | [m17-live-season](https://github.com/ReimagineMedias/beacon-yard/tree/m17-live-season) | A bad or infinite event multiplier falls back to the default instead of flooding the economy | [`FlagService.luau`](src/server/FlagService.luau), [`FlagService.spec.luau`](unit/specs/FlagService.spec.luau) |
+| Incident drill | [m17-live-season](https://github.com/ReimagineMedias/beacon-yard/tree/m17-live-season) | Friday 5 PM drill: CoinPack receipts failing, classed SEV-2, runbook followed to a kill switch | [`incident-runbook.md`](design/incident-runbook.md), [`IncidentOps.luau`](src/shared/IncidentOps.luau), [`incident-drill.luau`](scripts/lune/incident-drill.luau) |
+
 The repo is a stack of milestones. Each milestone is a git tag that adds one idea to the tag before it, starting from an empty baseplate.
 
 ## What you need
